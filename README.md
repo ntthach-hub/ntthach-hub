@@ -1,13 +1,36 @@
-### Hi, I'm Thach Ngoc Thao 👋
+<div align="center">
 
-Final-year **Data Science** student at **Saigon University (SGU)** in Ho Chi Minh City, Vietnam (GPA 3.3/4.0), focused on **Data Engineering & Analytics**.
+## Hello! 👋 I'm Thach Ngoc Thao
 
-- **Core Stack:** Python · SQL (PostgreSQL, MySQL, SQL Server) · Docker & Docker Compose · Apache Airflow · Pandas · Power BI · Pytest · GitHub Actions
-- **Currently:** Open to **Data Engineer / Data Analyst Intern** roles in Ho Chi Minh City (available immediately, full-time or flexible).
+Final-year Data Science student at Saigon University (SGU), Ho Chi Minh City.  
+Focused on Data Engineering & Analytics — building clean, reliable ETL pipelines and SQL workflows.
 
-#### Featured Projects
-1. [**vn_market_data_pipeline**](https://github.com/ntthach-hub/vn_market_data_pipeline) — Containerized 3-layer batch ETL pipeline (`raw → staging → analytics`) in PostgreSQL 15 with Airflow DAG, idempotent `UPSERT`, 6 `pytest` suites & GitHub Actions CI.
-2. [**ibm-hr-attrition-pipeline**](https://github.com/ntthach-hub/ibm-hr-attrition-pipeline) — Modular Python-to-PostgreSQL ELT workflow (`CSV → raw → staging → analytics`) with automated row-count validation and Power BI dashboard.
-3. [**student-health-risk-prediction**](https://github.com/ntthach-hub/student-health-risk-prediction) — Reproducible 6-stage imbalanced multi-class ML pipeline (CatBoost) lifting Balanced Accuracy from `0.859` to **`0.9498`**.
+</div>
 
-📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/thao-thach-715667314/) · [LeetCode](https://leetcode.com/u/thaothach0125/) · `thachngocthao05@gmail.com`
+### Languages
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="38" height="38" alt="SQL" title="SQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="38" height="38" alt="Java" title="Java" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" title="C++" />
+</p>
+
+### Databases & Data Engineering
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="38" height="38" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="38" height="38" alt="SQL Server" title="SQL Server" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="38" height="38" alt="Apache Airflow" title="Apache Airflow" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="38" height="38" alt="Docker" title="Docker" />
+</p>
+
+### Analytics & Tools
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="38" height="38" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="38" height="38" alt="Scikit-learn" title="Scikit-learn" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="38" height="38" alt="Pytest" title="Pytest" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" width="38" height="38" alt="Jupyter" title="Jupyter" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="38" height="38" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="38" height="38" alt="VS Code" title="VS Code" />
+</p>
